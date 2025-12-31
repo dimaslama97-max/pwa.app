@@ -1,0 +1,17 @@
+{
+  "name": "Kalkulator ROAS",
+  "short_name": "ROAS",
+  "description": "Hitung untung rugi iklan marketplace",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a0b2e",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
